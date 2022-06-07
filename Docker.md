@@ -33,7 +33,7 @@ To determine the values of the PUID and PGID, run `id <user>` in your console (r
 ## Notes
 * If you want your changes to persist, include a copy of the config folder and bind mount it to the app at /app/config. 
 
-### Changelog:
+### Changelog
 * **June 6th, 2022** Package updates: StreamDVR (RyleaStark-master), Apline 3.16 & streamlink 4.1.0
 * **August 2nd, 2021** Package updates: StreamDVR v0.14, Alpine 3.14, youtube-dl 2021.06.06 & streamlink 2.3.0
 * **May 3rd, 2021:** Rebase image to LinuxServer.io's Alpine image for customizable permissions.
