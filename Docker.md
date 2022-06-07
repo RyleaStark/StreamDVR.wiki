@@ -9,7 +9,7 @@ docker run --name=streamdvr \
 ghcr.io/RyleaStark/streamdvr:latest
 ```
 
-# Docker Compose
+## Docker Compose
 ```
 version: "3"
 services:
@@ -26,12 +26,11 @@ services:
       - PGID=1000
       - TZ=Europe/London
 ```
+# Notes
+* If you want your changes to persist, include a copy of the config folder and bind mount it to the app at /app/config.
 
 ## PUID/PGID
-To determine the values of the PUID and PGID, run `id <user>` in your console (replacing `<user>` with the username you wish files to be read/written with). It is most likely that you will use the id of yourself, which can be obtained by running the command without `<user>`. The two values you will be interested in are the `uid` and `gid`.
-
-## Notes
-* If you want your changes to persist, include a copy of the config folder and bind mount it to the app at /app/config. 
+To determine the values of the PUID and PGID, run `id <user>` in your console (replacing `<user>` with the username you wish files to be read/written with). It is most likely that you will use the id of yourself, which can be obtained by running the command without `<user>`. The two values you will be interested in are the `uid` and `gid`. 
 
 ### Changelog
 * **June 6th, 2022** Package updates: StreamDVR (RyleaStark-master), Apline 3.16 & streamlink 4.1.0
